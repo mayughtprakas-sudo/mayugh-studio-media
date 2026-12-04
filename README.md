@@ -1,3 +1,3 @@
-# Nobody Told You – media
+mayugh-studio-media
 
 Public video files used for scheduled uploads to the Nobody Told You YouTube and Instagram channels.

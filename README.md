@@ -1,3 +1,7 @@
-mayugh-studio-media
+# mayugh-studio-media
 
-Public video files used for scheduled uploads to the Nobody Told You YouTube and Instagram channels.
+Public video files used for scheduled uploads to YouTube and Instagram.
+
+- kerala-unfolded/ : Kerala Unfolded
+- easy-theory/ : Easy Theory
+- map-to-scale/ : Map to Scale

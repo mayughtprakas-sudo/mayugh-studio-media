@@ -13,7 +13,7 @@ Videos for the Map to Scale YouTube and Instagram channels.
   Sources: EIA, IEA, IMF PortWatch. Map: AWS Terrain Tiles; Sentinel-2 cloudless 2016 by EOX (CC BY 4.0); route schematic.
   #StraitOfHormuz #Hormuz #Oil #Geography #Maps #MapToScale #Shorts
 
-## 02 · Africa (scheduled 12 Dec 2026, 4:00 PM IST)
+## 02 · Africa (scheduled 14 Dec 2026, 4:00 PM IST)
 - File: `02-africa.mp4` (20 s, 1080×1920)
 - Title: Africa is bigger than you think #shorts
 - Caption:
